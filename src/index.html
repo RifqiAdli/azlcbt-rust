@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZLCBT Ujian</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ======================= LOGIN ======================= -->
+<section id="viewLogin" class="view">
+  <div class="kartu-login fade-in-up">
+    <div class="logo-bulat"><span>AZ</span></div>
+    <h1>AZLCBT Ujian</h1>
+    <p class="sub">Masuk dengan akun siswa kamu</p>
+
+    <div id="errLogin" class="pesan-error hidden">
+      <i class="ic-warn"></i><span id="errLoginTeks"></span>
+    </div>
+
+    <form id="formLogin" autocomplete="off">
+      <label class="lbl">Username</label>
+      <input type="text" id="username" class="input" required autofocus>
+      <label class="lbl">Password</label>
+      <input type="password" id="password" class="input" required>
+      <button type="submit" id="btnLogin" class="btn btn-primer btn-lebar">Masuk</button>
+    </form>
+
+    <button id="btnGantiServer" class="link-kecil">Ganti alamat server</button>
+    <p class="footer-kecil">AZLCBT Ujian &middot; Desktop</p>
+  </div>
+</section>
+
+<!-- ================= GANTI SERVER ================= -->
+<section id="viewServer" class="view hidden">
+  <div class="kartu-login fade-in-up">
+    <h1 class="kecil">Alamat Server</h1>
+    <p class="sub">Alamat website AZLCBT sekolah kamu, contoh: https://cbt.sekolahku.sch.id</p>
+    <input type="text" id="inputServer" class="input" placeholder="https://...">
+    <button id="btnSimpanServer" class="btn btn-primer btn-lebar">Simpan</button>
+    <button id="btnBatalServer" class="link-kecil">Batal</button>
+  </div>
+</section>
+
+<!-- ======================= DASHBOARD ======================= -->
+<section id="viewDashboard" class="view hidden">
+  <header class="topbar">
+    <div class="profil">
+      <div class="avatar" id="avatarWrap"><span id="avatarHuruf">?</span></div>
+      <div>
+        <div class="nama" id="namaSiswa">-</div>
+        <div class="kelas" id="kelasSiswa">-</div>
+      </div>
+    </div>
+    <div class="aksi-top">
+      <button id="btnRefresh" class="btn-ikon" title="Segarkan">&#8635;</button>
+      <button id="btnLogout" class="btn-ikon" title="Keluar">&#9099;</button>
+    </div>
+  </header>
+
+  <main id="daftarUjian" class="daftar"></main>
+
+  <div id="kosong" class="kosong hidden">
+    <p>Belum ada ujian untuk kamu saat ini.</p>
+    <button id="btnRefreshKosong" class="btn btn-outline">Segarkan</button>
+  </div>
+
+  <div id="muatDashboard" class="muat hidden"><div class="spinner"></div></div>
+</section>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Izin untuk jendela utama (login + dashboard) AZLCBT Desktop",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "allow-get-base-url",
+    "allow-set-base-url",
+    "allow-login",
+    "allow-dashboard",
+    "allow-logout",
+    "allow-buka-ujian",
+    "allow-akhiri-ujian",
+    "allow-tandai-keluar-sengaja",
+    "allow-buka-pengaturan-fokus"
+  ]
+}
